@@ -66,6 +66,7 @@ You can find more about my work and publications [online](https://g.co/kgs/mmysc
 * [LinkedIn](https://www.linkedin.com/in/chjs)
 * [ORCID](https://orcid.org/0000-0002-0462-2144)
 * [DBLP](https://dblp.org/pid/129/2811-1.html)
+* [alphaXiv](https://www.alphaxiv.org/@jungsik-choi)
 
 ---
 <div class="footer">Last Updated Date: Aug. 2026</div>
